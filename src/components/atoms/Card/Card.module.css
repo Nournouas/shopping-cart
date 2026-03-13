@@ -1,0 +1,55 @@
+.cardDiv{
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    gap: 8px;
+    min-width: min(400px, 80vw);
+    justify-content: space-between;
+    border-radius: 4px;
+}
+
+.cardImg{
+    height: 300px;
+    object-fit: contain;
+    background-color: #faf9f5;
+    padding: 32px 16px;
+}
+
+.cardTitle{
+    font-size: 18px;
+}
+
+.subtitle{
+    font-size: 16px;
+}
+
+.innerCardDiv{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.linkWrapper{
+    transition: 100ms ease-in;
+    text-decoration: none;
+    color: black;
+}
+
+.linkWrapper:visited{
+    color: black;
+}
+
+
+.outerContainer{
+    display: flex;
+    flex-direction: column;
+    transition: 100ms ease-in;
+}
+
+.outerContainer:hover{
+    display: flex;
+    flex-direction: column;
+    transition: 100ms ease-in;
+    scale: 1.05;
+}

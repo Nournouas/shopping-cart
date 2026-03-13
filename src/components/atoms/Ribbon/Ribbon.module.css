@@ -1,0 +1,9 @@
+.ribbon{
+    padding: 8px;
+    background-color: #5E4E84;
+    width: 100%;
+    display: flex;
+    color: aliceblue;
+    text-align: center;
+    justify-content: center;
+}

@@ -1,0 +1,50 @@
+.checkoutDiv{
+    padding-top: 10vh;
+    max-width: 40vw;
+    min-width: 30vw;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-content: center;
+    padding-bottom: 10vh;
+}
+
+.itemDiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid black;
+}
+
+.itemImg{
+    width: 50px;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+.innerItemDiv{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+p{
+    max-width: 70%;
+}
+
+span{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.totalPrice{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.priceDiv{
+    display: flex;
+    gap: 32px;
+}

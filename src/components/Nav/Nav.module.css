@@ -1,0 +1,11 @@
+.navDiv{
+    display: flex;
+    align-items: start;
+    position: sticky;
+    top: 0px;
+    gap: 5vw;
+    padding: 24px 5vw 24px 5vw;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    z-index: 1;
+}

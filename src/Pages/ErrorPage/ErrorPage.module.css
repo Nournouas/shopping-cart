@@ -1,0 +1,17 @@
+.errorDiv{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    padding-top: 20vh;
+}
+
+.errorTitle{
+    font-size: 64px;
+}
+
+.errorHyperLink{
+    composes: hyperLink from "../../globalcss/index.module.css";
+    color: rgb(156, 15, 15); 
+}
