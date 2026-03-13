@@ -31,12 +31,11 @@ const router = createBrowserRouter([
 export default function App() {
   let data = getData();
   const [cart, setCart] = useState([])
-  let [items, setItems] = useState(0);
 
   if (data.type === "p") return <>{data}</>
   else{
     return (
-      <cartContext.Provider value={{cart, setCart, data, items, setItems}}>
+      <cartContext.Provider value={{cart, setCart, data}}>
         <RouterProvider router={router} />
       </cartContext.Provider>
     )

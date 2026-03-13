@@ -48,8 +48,5 @@
 }
 
 .outerContainer:hover{
-    display: flex;
-    flex-direction: column;
-    transition: 100ms ease-in;
     scale: 1.05;
 }

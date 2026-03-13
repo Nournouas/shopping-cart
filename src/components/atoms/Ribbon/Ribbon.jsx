@@ -1,4 +1,3 @@
-import React from 'react'
 import styles from "./Ribbon.module.css"
 
 export default function Ribbon(props) {

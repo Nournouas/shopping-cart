@@ -11,7 +11,6 @@ export default function Checkout(props) {
 
   function purchase(){
     cartState.setCart([]);
-    cartState.setItems(0)
     props.setPurchased(() => true)
     //cartItemsContainer.appendChild(<CheckoutExit />)
   }

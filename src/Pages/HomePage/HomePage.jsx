@@ -4,11 +4,10 @@ import CardSection from "../../components/CardSection/CardSection"
 import Ribbon from "../../components/atoms/Ribbon/Ribbon"
 
 function HomePage() {
-
   return (
     <>
-      <Ribbon text="SHOP OUR ICONIC JOHN HARDY JEWLERY ONLY THIS MONTH"/>
-      <Nav></Nav>
+      <Ribbon text="SHOP OUR ICONIC JOHN HARDY JEWELRY ONLY THIS MONTH!"/>
+      <Nav />
       <HeroSection />
       <CardSection />
     </>

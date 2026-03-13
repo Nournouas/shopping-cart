@@ -10,29 +10,19 @@ export default function Card(props) {
   const shopData = useContext(cartContext).data
 
     function handleAddToCart(id){
-    const wantedItem = shopData[id-1];
-    //takes care of first try
-    if (cartState.cart.length === 0){
-      cartState.setItems(value => value + 1);
-      cartState.setCart(oldArray => [...oldArray, {item: wantedItem, quantity: 1}])
-      return;
-    }
+      const wantedItem = shopData[id - 1];
 
-    for (let i = 0; i < cartState.cart.length ; i++){
-      //if loop through entire cart and cant find item already in cart, add new item with quantity 1
-      if (cartState.cart[i].item.id != id && i === (cartState.cart.length - 1)){
-        cartState.setItems(value => value + 1);
-        cartState.setCart(oldArray => [...oldArray, {item: wantedItem, quantity: 1}])
-      }
-      //if found item already in cart. then 
-      else if(cartState.cart[i].item.id === id){
-        let newCart = cartState.cart.map(item => item.item.id === id ? {item: item.item, quantity: item.quantity + 1} : item)
-        cartState.setItems(value => value + 1);
-        cartState.setCart(newCart);
-        break;
-      }
-    }
+      cartState.setCart(prev => {
+        const exists = prev.find(entry => entry.item.id === id);
+        if (exists) {
+          return prev.map(entry =>
+            entry.item.id === id ? {...entry, quantity: entry.quantity + 1} : entry
+          );
+        }
+        return [...prev, {item: wantedItem, quantity:1}]
+      });
   }
+
   //next is make the button work but 
   return (
     <div className={styles.outerContainer}>

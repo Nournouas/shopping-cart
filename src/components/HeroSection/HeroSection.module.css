@@ -1,13 +1,12 @@
 .heroDiv{
     composes: centerDiv from "../../globalcss/index.module.css";
     padding: 20vh 15vw;
-background: linear-gradient(
-  180deg,
-  #ffffff 0%,
-  #f8f5d6 60%,
-  #f4f0bf 100%
-);
-    background-attachment: fixed;
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f8f5d6 60%,
+        #f4f0bf 100%
+    );
     background-size: 200% 200%;
 }
 
